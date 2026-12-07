@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1240" height="888" viewBox="0 0 1240 888" role="img" aria-labelledby="map-title map-desc">
+  <title id="map-title">Vertigo — le dossier suit le travail</title>
+  <desc id="map-desc">Le parcours visé relie prospection, gestion de projet et production. Le pilote en production associe les sources autorisées, les assistants personnels, les contrôles du serveur et la mémoire métier. Le 30 novembre, un échec d’envoi a été rapproché de sa source. Un reçu et l’état de suivi ont été relus, soit deux écritures vérifiées sur deux. Aucun message n’a été envoyé durant l’opération et la progression globale est restée au même stade. La cause de transport a été identifiée et la validité de l’adresse reste inconnue.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto-start-reverse" markerUnits="userSpaceOnUse">
+      <path d="M1 1L8 5L1 9" fill="none" stroke="#52736b" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+    <style>
+      text { font-family: 'DejaVu Sans', Arial, sans-serif; fill: #122a29; }
+      .hero-title { font-size: 41px; font-weight: 700; fill: #fffdf6; }
+      .hero-sub { font-size: 19px; fill: #cee3d9; }
+      .title { font-size: 23px; font-weight: 700; }
+      .body { font-size: 17px; fill: #344d48; }
+      .label { font-size: 13px; font-weight: 700; letter-spacing: 1.15px; fill: #2a5b50; }
+      .stage { font-size: 14px; fill: #2a5b50; }
+      .case-title { font-size: 25px; font-weight: 700; fill: #fffdf6; }
+      .case-body { font-size: 17px; fill: #ddebe4; }
+      .case-label { font-size: 13px; font-weight: 700; letter-spacing: 1px; fill: #aedbca; }
+      .case-strong { font-size: 18px; font-weight: 700; fill: #fffdf6; }
+      .line { fill: none; stroke: #52736b; stroke-width: 1.7; stroke-linecap: round; marker-end: url(#arrow); }
+      .dashed { stroke-dasharray: 4 5; }
+      .both { marker-start: url(#arrow); }
+    </style>
+  </defs>
+
+  <rect x="1" y="1" width="1238" height="886" rx="25" fill="#f6f7f0" stroke="#cfd8ce" stroke-width="2"/>
+  <path d="M26 2H1214Q1238 2 1238 26V133H2V26Q2 2 26 2Z" fill="#15352f"/>
+  <path d="M43 32l11 15 11-15m-11 21 16-21" fill="none" stroke="#baf29b" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="88" y="47" class="case-label">VERTIGO / FLOORPLAN</text>
+  <text x="42" y="94" class="hero-title">Le dossier suit le travail</text>
+  <text x="44" y="119" class="hero-sub">Des assistants personnels, une mémoire d’agence et des preuves au bon endroit.</text>
+
+  <text x="44" y="173" class="label">PARCOURS VISÉ</text>
+  <path d="M354 247H434" class="line dashed"/>
+  <path d="M768 247H848" class="line dashed"/>
+  <rect x="44" y="190" width="310" height="115" rx="18" fill="#fffdf7" stroke="#cfd8ce"/>
+  <text x="64" y="226" class="title">Prospection</text>
+  <text x="64" y="252" class="body">Qualifier, préparer le contact,</text>
+  <text x="64" y="276" class="body">transmettre le rendez-vous.</text>
+  <rect x="440" y="190" width="328" height="115" rx="18" fill="#fffdf7" stroke="#cfd8ce"/>
+  <text x="460" y="226" class="title">Gestion de projet</text>
+  <text x="460" y="252" class="body">Reprendre le dossier, cadrer</text>
+  <text x="460" y="276" class="body">la mission et valider la version.</text>
+  <rect x="854" y="190" width="342" height="115" rx="18" fill="#fffdf7" stroke="#cfd8ce"/>
+  <text x="874" y="226" class="title">Production</text>
+  <text x="874" y="252" class="body">Attribuer le lot, produire</text>
+  <text x="874" y="276" class="body">et remettre la bonne version.</text>
+
+  <text x="44" y="353" class="label">SOCLE EN PRODUCTION · PÉRIMÈTRE DU PILOTE</text>
+  <rect x="44" y="380" width="300" height="184" rx="18" fill="#fffdf7" stroke="#cfd8ce"/>
+  <text x="64" y="416" class="title">Sources métiers</text>
+  <text x="64" y="446" class="body">Gmail, dossiers et pièces</text>
+  <text x="64" y="471" class="body">accessibles selon le compte.</text>
+  <path d="M64 491H324" stroke="#d7dfd6"/>
+  <text x="64" y="523" class="stage">L’outil d’origine fait foi</text>
+  <text x="64" y="546" class="stage">pour son propre objet.</text>
+
+  <path d="M345 467H403" class="line both"/>
+  <rect x="405" y="380" width="430" height="184" rx="18" fill="#e6f0e5" stroke="#b7cec0"/>
+  <text x="425" y="416" class="title">Assistant dans ChatGPT</text>
+  <text x="425" y="446" class="body">Retrouver le contexte et appliquer la méthode.</text>
+  <path d="M425 467H815" stroke="#b7cec0"/>
+  <text x="425" y="501" class="title">Serveur d’outils (MCP)</text>
+  <text x="425" y="528" class="body">Vérifier profil, portée et résultat</text>
+  <text x="425" y="550" class="body">pour les appels reçus.</text>
+
+  <path d="M836 467H894" class="line both"/>
+  <rect x="896" y="380" width="300" height="184" rx="18" fill="#fffdf7" stroke="#cfd8ce"/>
+  <text x="916" y="416" class="title">Mémoire métier</text>
+  <text x="916" y="446" class="body">Notion et références de source.</text>
+  <text x="916" y="471" class="body">Décisions, versions et reçus.</text>
+  <path d="M916 491H1176" stroke="#d7dfd6"/>
+  <text x="916" y="523" class="stage">Reprendre depuis le dernier</text>
+  <text x="916" y="546" class="stage">état confirmé.</text>
+
+  <text x="44" y="598" class="stage">Le collaborateur décide des envois et des remises. À terme, le client pourra autoriser une source ciblée.</text>
+  <path d="M44 618H1196" stroke="#cfd8ce"/>
+
+  <rect x="44" y="641" width="1152" height="204" rx="22" fill="#15352f"/>
+  <text x="68" y="672" class="case-label">CAS RÉEL / RAPPROCHEMENT DU 30 NOVEMBRE</text>
+  <text x="68" y="706" class="case-title">Comment le suivi reprend après un échec d’envoi</text>
+  <path d="M68 721H1172" stroke="#4f7065"/>
+  <text x="68" y="752" class="case-label">SOURCE</text>
+  <text x="68" y="779" class="case-body">Échec de transport identifié</text>
+  <text x="68" y="803" class="case-body">dans la messagerie.</text>
+  <text x="453" y="752" class="case-label">PERSISTANCE</text>
+  <text x="453" y="779" class="case-body">Reçu relié à la source.</text>
+  <text x="453" y="803" class="case-strong">2 écritures vérifiées sur 2.</text>
+  <text x="834" y="752" class="case-label">REPRISE</text>
+  <text x="834" y="779" class="case-body">Suivi mis à jour. Validité</text>
+  <text x="834" y="803" class="case-body">de l’adresse encore inconnue.</text>
+  <text x="68" y="829" class="case-label">0 NOUVEL ENVOI · PROGRESSION GLOBALE AU MÊME STADE</text>
+</svg>
