@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Explorez Vertigo à travers cinq conversations de démonstration avec un Dot.">
+  <title>Vertigo · Conversations Dot</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="scenarios.js"></script>
+  <script defer src="render.js"></script>
+</head>
+<body>
+  <header class="top">
+    <a class="wordmark" href="../">Vertigo <span>Étude de cas</span></a>
+    <a href="../floorplan/">Explorer le Floorplan ↗</a>
+  </header>
+  <main>
+    <section class="intro">
+      <h1>Le travail reprend dans la conversation.</h1>
+      <p>Un Dot, le plugin Vertigo et le contexte du dossier. Explorez cinq façons de passer de la question au prochain geste.</p>
+    </section>
+    <nav id="scenario-nav" aria-label="Choisir une conversation"></nav>
+    <section id="conversation" aria-labelledby="conversation-title">
+      <header class="stage-head">
+        <span class="avatar" aria-hidden="true">V</span>
+        <h2 id="conversation-title"></h2>
+        <span class="demo">Scénario de démonstration</span>
+      </header>
+      <ol class="messages" id="messages" aria-label="Messages"></ol>
+      <footer class="composer"><span class="plugin">Plugin Vertigo connecté</span><span class="placeholder">Écrire un message…</span></footer>
+    </section>
+    <p class="capture"><a id="capture" href="../illustrations/dot-daily-go.png">Ouvrir la capture de cette conversation ↗</a></p>
+    <section class="abilities">
+      <h2>Ce que le Dot permet de faire</h2>
+      <div>
+        <article><h3>Savoir quoi faire</h3><ul><li>Faire le point avec Daily Go.</li><li>Retrouver qui doit décider et ce qui bloque.</li><li>Reprendre après un incident.</li></ul></article>
+        <article><h3>Interroger le dossier</h3><ul><li>Relire les sources accessibles à son rôle.</li><li>Retrouver un échange, une décision ou une version.</li><li>Repérer ce qui reste à confirmer.</li></ul></article>
+        <article><h3>Préparer le travail</h3><ul><li>Rechercher un signal public et préparer un brouillon.</li><li>Préparer un rendez-vous, une relecture ou une remise.</li><li>Proposer le rattachement d’une pièce au bon dossier.</li></ul></article>
+      </div>
+    </section>
+  </main>
+  <footer class="top"><a href="https://github.com/Soynido/vertigo-case-study">Étude de cas sur GitHub</a></footer>
+</body>
+</html>

@@ -1,0 +1,68 @@
+:root {
+  color-scheme: dark;
+  --bg: #0c111b;
+  --surface: #121b2b;
+  --panel: #1d2a3d;
+  --text: #f0f5ff;
+  --muted: #a7b6ce;
+  --bright: #b7caff;
+  --line: #32425d;
+  font: 16px/1.48 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+* { box-sizing: border-box }
+body { margin: 0; background: var(--bg); color: var(--text) }
+a { color: var(--bright); text-underline-offset: .21em }
+a:focus-visible { outline: 2px solid #c9d8ff; outline-offset: 4px }
+.top { display: flex; justify-content: space-between; align-items: center; gap: 14px; padding: 18px max(5vw, 16px); border-bottom: 1px solid var(--line); font-size: 14px }
+.wordmark { color: var(--text); text-decoration: none; font-weight: 750 }
+.wordmark span { color: var(--muted); font-weight: 450; margin-left: .4em }
+main { width: min(1120px, 100% - 44px); margin: 0 auto }
+.intro { padding: 38px 0 23px }
+h1 { margin: 0; font-size: clamp(2rem, 5vw, 3.9rem); line-height: 1.03; letter-spacing: -.05em }
+.intro p { color: var(--muted); margin: 12px 0 0 }
+nav { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 14px }
+nav a { font-size: .88rem; text-decoration: none; padding: 7px 12px; border: 1px solid var(--line); border-radius: 9px; color: var(--muted) }
+nav a[aria-current], nav a:hover { background: #d3ddff; color: #172545; border-color: #d3ddff }
+#conversation { background: linear-gradient(170deg, #162139, var(--surface) 44%); border: 1px solid var(--line); border-radius: 18px; overflow: hidden }
+.stage-head { display: grid; grid-template-columns: auto 1fr auto; align-items: center; gap: 12px; padding: 18px 24px; border-bottom: 1px solid var(--line) }
+.stage-head h2 { font-size: 1rem; margin: 0 }
+.avatar { display: grid; place-items: center; color: #0d1930; background: #b9ccff; width: 35px; aspect-ratio: 1; border-radius: 11px 11px 11px 3px; font-size: 1.1rem; font-weight: 850 }
+.demo { font-size: .72rem; color: #cfdbf6; border: 1px solid #4d6084; padding: 5px 8px; border-radius: 6px }
+.messages { display: flex; flex-direction: column; gap: 13px; list-style: none; padding: 22px 24px; margin: auto; max-width: 930px }
+.message { max-width: 85%; align-self: flex-start }
+.message.you { align-self: flex-end }
+.speaker { margin: 0 0 4px 3px; font-size: .73rem; font-weight: 680; color: var(--muted) }
+.you .speaker { text-align: right; margin-right: 3px }
+.bubble { margin: 0; padding: 11px 15px; background: var(--panel); border: 1px solid #30415e; border-radius: 4px 15px 15px 15px; white-space: pre-line }
+.bubble p { margin: 0 }
+.you .bubble { background: #354e94; color: white; border-color: #5b73b4; border-radius: 15px 4px 15px 15px }
+.mention { border: 1px solid #aebfe97f; border-radius: 5px; background: #213669; padding: .08em .4em; font-size: .85em; font-weight: 760; margin-right: .18em; white-space: nowrap }
+.bubble dl { margin: 9px 0 0 }
+.result { border-left: 2px solid #7d98e5; margin-top: 7px; padding-left: 10px }
+.result dt { font-weight: 700 }
+.result dd { margin: 0; color: #dae5fa }
+.sources { display: flex; list-style: none; flex-wrap: wrap; padding: 0; gap: 5px; margin: 10px 0 0 }
+.sources li { color: #c9d7f7; border: 1px solid #4b5e83; padding: 2px 6px; border-radius: 6px; font-size: .73rem }
+.composer { display: flex; gap: 8px 14px; align-items: center; flex-wrap: wrap; margin: 0 24px 20px; padding: 10px 12px; border: 1px solid var(--line); background: #0e1624; border-radius: 11px }
+.plugin { color: #d0e5e3; font-size: .78rem; display: inline-flex; gap: 6px; align-items: center }
+.plugin::before { content: ''; width: 7px; height: 7px; background: #84d9c0; border-radius: 50% }
+.placeholder { color: var(--muted); font-size: .85rem }
+.capture { font-size: .86rem }
+.abilities { margin: 38px 0 48px }
+.abilities h2 { font-size: 1.75rem; letter-spacing: -.035em }
+.abilities div { display: grid; grid-template-columns: repeat(3, 1fr); gap: 13px }
+.abilities article { background: var(--surface); border: 1px solid var(--line); padding: 16px; border-radius: 12px }
+.abilities h3 { margin: 0 0 6px }
+.abilities ul { padding-left: 18px; margin: 0; color: var(--muted); font-size: .9rem }
+.abilities li + li { margin-top: 5px }
+@media (max-width: 650px) {
+  main { width: calc(100% - 24px) }
+  .intro { padding-top: 25px }
+  .stage-head { grid-template-columns: auto 1fr; padding: 12px; gap: 8px }
+  .demo { grid-column: 2; justify-self: start }
+  .messages { padding: 13px 10px; gap: 11px }
+  .message { max-width: 94% }
+  .bubble { padding: 9px 10px }
+  .composer { margin: 0 10px 11px }
+  .abilities div { grid-template-columns: 1fr }
+}
