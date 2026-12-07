@@ -1,12 +1,18 @@
 # Vertigo · Étude de cas d’un pilote en production
 
-**Le pilote de Vertigo a été déployé en production pour une agence web.** Son infrastructure est en service et permet aux collaborateurs de retrouver dans ChatGPT le contexte et les sources auxquels leur rôle donne accès.
+J’ai conçu Vertigo et piloté sa mise en production pour une agence web. Ses assistants aident l’équipe à reprendre un dossier, retrouver ses sources et préparer le prochain geste dans le périmètre de chacun.
 
-Dans une agence web, un dossier change de mains plusieurs fois. La personne qui reprend doit savoir ce qui a été promis, sur quelle preuve, dans quelle version et avec qui. Vertigo donne à chacun un assistant personnel qui s’appuie sur la même mémoire métier et prépare la suite du travail dans son périmètre.
+## [↗ Explorer le Floorplan interactif](https://soynido.github.io/vertigo-case-study/floorplan/#tour=0)
 
-Cette étude de cas retrace mon rôle jusqu’à la mise en service du pilote. J’ai cadré le besoin, conçu les parcours et les contrats, piloté l’implémentation assistée par IA et organisé les essais avec l’équipe. Le pilote a commencé par la prospection et la reprise de travail entre deux conversations.
+Cliquez sur une brique pour ouvrir sa fiche et suivre ses liens. La carte relie les assistants, le serveur d’outils, la mémoire partagée et le parcours de l’agence.
 
-**[Explorer le Floorplan interactif](https://soynido.github.io/vertigo-case-study/)** · [Ouvrir les conversations Dot](https://soynido.github.io/vertigo-case-study/dot/)
+| [Vue d’ensemble](https://soynido.github.io/vertigo-case-study/floorplan/#tour=0) | [À l’intérieur d’une brique](https://soynido.github.io/vertigo-case-study/floorplan/#v=n%3Aruntime&s=n%3Aruntime.server) |
+| --- | --- |
+| [![Carte générale de Vertigo et liens entre les grands blocs](assets/floorplan-vue-ensemble.png)](https://soynido.github.io/vertigo-case-study/floorplan/#tour=0) | [![Fiche du serveur d’outils dans le sous-système Dot et infrastructure](assets/floorplan-detail-infra.png)](https://soynido.github.io/vertigo-case-study/floorplan/#v=n%3Aruntime&s=n%3Aruntime.server) |
+
+[Ouvrir les conversations Dot](https://soynido.github.io/vertigo-case-study/dot/)
+
+En agence, un dossier change de mains plusieurs fois. La personne qui le reprend doit savoir ce qui a été promis, sur quelle base, dans quelle version et avec qui. J’ai cadré ce besoin, conçu les parcours et les contrats, piloté l’implémentation assistée par IA et organisé les essais avec l’équipe. Le pilote a commencé par la prospection et la reprise de travail entre deux conversations.
 
 ## Du premier contact au livrable
 
@@ -19,8 +25,6 @@ Le parcours conçu repose sur trois relais.
 Le pilote a servi à retrouver du contexte sous plusieurs profils et à rapprocher des événements métier. Par exemple, après un échec d’envoi, l’événement de messagerie et l’état de suivi restent reliés. La personne qui reprend voit pourquoi la piste demande son attention et peut décider de la suite.
 
 ## Une mémoire commune, des assistants personnels
-
-[![Floorplan Vertigo. Le socle en production relie les assistants dans ChatGPT, les contrôles, les sources autorisées et la mémoire métier. La lecture depuis un Dot personnel est observée sur le pilotage. Le parcours visé relie prospection, gestion de projet et production.](assets/vertigo-floorplan.png)](https://soynido.github.io/vertigo-case-study/floorplan/)
 
 Les outils d’origine restent la référence pour leurs objets, comme le mail envoyé, l’événement ou le fichier. La mémoire partagée conserve les faits utiles, les décisions et les références retenues. L’assistant applique la méthode du métier et propose la suite. Les contrôles déterministes vérifient les opérations reçues, les droits et la reprise. La personne habilitée garde la décision métier.
 
