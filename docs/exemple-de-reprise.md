@@ -1,4 +1,4 @@
-# Exemple fictif · Reprendre un dossier après le rendez-vous
+# Exemple · Reprendre un dossier après le rendez-vous
 
 **Situation.** Un prospect veut améliorer un parcours de réservation. La personne qui a mené le rendez-vous dispose d’une note attribuée. Le fichier du compte rendu est encore attendu.
 
