@@ -6,6 +6,8 @@ Dans une agence web, un dossier change de mains plusieurs fois. La personne qui 
 
 Cette étude de cas retrace mon rôle jusqu’à la mise en service du pilote. J’ai cadré le besoin, conçu les parcours et les contrats, piloté l’implémentation assistée par IA et organisé les essais avec l’équipe. Le pilote a commencé par la prospection et la reprise de travail entre deux conversations.
 
+**[Explorer le Floorplan interactif](https://soynido.github.io/vertigo-case-study/)** · [Ouvrir les conversations Dot](https://soynido.github.io/vertigo-case-study/dot/)
+
 ## Du premier contact au livrable
 
 Le parcours conçu repose sur trois relais.
@@ -14,11 +16,11 @@ Le parcours conçu repose sur trois relais.
 2. **Gestion de projet.** À partir de ces éléments, le responsable peut reprendre l’échange, vérifier ce qui est établi, demander la pièce qui manque et préparer la proposition. Une décision retenue garde la version qui l’a motivée et la personne qui l’a prise.
 3. **Production.** Un lot accepté devient du travail attribué. Chaque responsable retrouve le résultat attendu, les accès utiles et la version à remettre. La personne habilitée contrôle la pièce avant sa transmission.
 
-En production, le pilote a servi à relire du contexte autorisé sous des profils distincts et à rapprocher des événements métier. Une lecture de pilotage via un Dot personnel a également été observée. L’équipe a rapporté des reprises de travail en conversation neuve et l’évolution de méthodes dans la mémoire commune. Un essai local sur données fictives a aussi éprouvé la reprise après une réponse perdue. Deux surfaces simulées ont retrouvé le même brouillon et le compteur a avancé une seule fois.
+Le pilote a servi à retrouver du contexte sous plusieurs profils et à rapprocher des événements métier. Par exemple, après un échec d’envoi, l’événement de messagerie et l’état de suivi restent reliés. La personne qui reprend voit pourquoi la piste demande son attention et peut décider de la suite.
 
 ## Une mémoire commune, des assistants personnels
 
-[![Floorplan Vertigo. Le socle en production relie les assistants dans ChatGPT, les contrôles, les sources autorisées et la mémoire métier. La lecture depuis un Dot personnel est observée sur le pilotage. Le parcours visé relie prospection, gestion de projet et production.](assets/vertigo-floorplan.png)](assets/vertigo-floorplan.svg)
+[![Floorplan Vertigo. Le socle en production relie les assistants dans ChatGPT, les contrôles, les sources autorisées et la mémoire métier. La lecture depuis un Dot personnel est observée sur le pilotage. Le parcours visé relie prospection, gestion de projet et production.](assets/vertigo-floorplan.png)](https://soynido.github.io/vertigo-case-study/floorplan/)
 
 Les outils d’origine restent la référence pour leurs objets, comme le mail envoyé, l’événement ou le fichier. La mémoire partagée conserve les faits utiles, les décisions et les références retenues. L’assistant applique la méthode du métier et propose la suite. Les contrôles déterministes vérifient les opérations reçues, les droits et la reprise. La personne habilitée garde la décision métier.
 
